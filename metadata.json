@@ -1,0 +1,6 @@
+{
+  "name": "Flore Salon Billing",
+  "description": "Complete billing, POS, staff commission, service catalog, and analytics software for Flore Unisex Salon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
